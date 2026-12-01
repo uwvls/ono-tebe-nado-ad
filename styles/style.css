@@ -1,1 +1,73 @@
-/* место для вашего кода */
+
+.header {
+  display:grid;
+  grid-template-columns: 1fr 148px 1fr;
+  align-items:center;
+  padding: 92px 50px 96px 50px;
+  background-color: #b888;
+
+}
+.header__logo {
+  grid-column:2;
+  justify-self:center;
+}
+
+.header__logo-image {
+  display:block;
+  width: 148px;
+  height: 105px;
+
+}
+
+.header__menu {
+  grid-column:1;
+  justify-self:start;
+
+}
+
+.header__menu-list {
+  display:flex;
+  flex-direction: row;
+  column-gap:32px;
+  list-style: none;
+}
+
+.header__menu-item {
+  list-style:circle;
+
+}
+.address {
+  display:flex;
+  max-width:240px;
+  font-style:normal;
+  font-weight:400;
+  font-size:18px;
+  line-height:24.3px;
+  list-style:none;
+
+}
+.address__list {
+  list-style:none;
+}
+.address,
+.header__address{
+  justify-self:end;
+  grid-column:3;
+
+}
+
+.cover {
+  padding:165px 50px 50px 50px;
+}
+
+.lots {
+  padding: 74px 0 53px 0;
+}
+
+.about {
+  padding: 35px 24px 13px 47px;
+}
+.footer {
+  padding: 0 50px 82px 50px;
+
+}
