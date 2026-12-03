@@ -4,9 +4,8 @@
   grid-template-columns: 1fr 148px 1fr;
   align-items:center;
   padding: 92px 50px 96px 50px;
-  background-color: #b888;
-
 }
+
 .header__logo {
   grid-column:2;
   justify-self:center;
@@ -22,6 +21,7 @@
 .header__menu {
   grid-column:1;
   justify-self:start;
+  align-self:center;
 
 }
 
@@ -30,14 +30,19 @@
   flex-direction: row;
   column-gap:32px;
   list-style: none;
+  margin:0;
+  padding:-41px 0 -43px 0;
+
 }
 
 .header__menu-item {
   list-style:circle;
 
+
 }
 .address {
   display:flex;
+  flex-direction:column;
   max-width:240px;
   font-style:normal;
   font-weight:400;
@@ -49,25 +54,273 @@
 .address__list {
   list-style:none;
 }
-.address,
+
 .header__address{
   justify-self:end;
   grid-column:3;
+  align-self:center;
 
 }
 
 .cover {
   padding:165px 50px 50px 50px;
+  background-image: url(../images/cover.jpg);
+  background-repeat: no-repeat;
+  background-position:center;
+  background-size: cover;
+  min-height: 757px;
+  position:relative;
+  z-index: 1;
 }
 
+.cover__title {
+  color:#fff;
+  line-height:1.15;
+  font-family: 'Raleway', sans-serif;
+  font-weight:700;
+  letter-spacing: 0.3em;
+  font-size: 100px;
+  text-transform: uppercase;
+}
+.overlay {
+  position:absolute;
+  inset:0;
+  background-color: rgb(0 0 0/0.6);
+  z-index: -1;
+}
+.aligned-text {
+  display: block;
+
+}
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.no-letter-spacing {
+  letter-spacing:0;
+}
+
+.cover__description {
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  margin-top:106px;
+}
+
+.cover__description-text {
+  margin:0;
+  color:#fff;
+  line-height:28px;
+  font-family: 'Raleway', sans-serif;
+  font-weight:400;
+  font-size: 22px;
+  text-transform: uppercase;
+  word-spacing: 18.5px;
+
+}
+.bet-button {
+  border: 1px solid #fff;
+  padding:12px 32px;
+  color:#fff;
+  font-family: 'Raleway', sans-serif;
+  font-weight:500;
+  font-size: 22px;
+  line-height: normal;
+  text-transform: uppercase;
+  background-color: transparent;
+  cursor:pointer;
+
+}
 .lots {
-  padding: 74px 0 53px 0;
+  padding: 180px 24px 0;
+}
+.lots__heading {
+  margin: 0 0 27px 40px;
+  color:#000;
+  line-height:normal;
+  font-family: 'Raleway', sans-serif;
+  font-weight:700;
+  font-size: 40px;
+  text-transform: uppercase;
+
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  width: 334px;
+  min-height: 596px;
+}
+
+.card-link {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 48px 40px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.card_type_film {
+  background-image: url(../images/card-lot-01.jpg);
+}
+.card_type_book {
+  background-image: url(../images/card-lot-02.jpg);
+}
+
+.card_type_picture {
+  background-image: url(../images/card-lot-03.jpg);
+}
+
+.card__title {
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.card__text {
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin-top: 30px;
+  margin-left: 40px;
+  color: #000000;
+  font-family: 'Raleway', sans-serif;
+  font-size: 20px;
+  line-height: normal;
+  text-decoration: underline;
 }
 
 .about {
-  padding: 35px 24px 13px 47px;
+  display: grid;
+  grid-template-columns: 334px 1fr;
+  column-gap: 25px;
+  padding: 35px 24px 0;
 }
-.footer {
-  padding: 0 50px 82px 50px;
 
+.about__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #000000;
+}
+
+.about__logo-image {
+  width: 148px;
+  height: 114px;
+}
+
+.about__title {
+  margin: 101px 0 100px;
+  color: #000000;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #000000;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.about__text p {
+  margin: 0;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: start;
+  margin-top: 180px;
+  padding: 0 50px 82px;
+}
+
+.footer__address {
+  justify-self: start;
+  max-width: 264px;
+}
+
+.footer__menu {
+  justify-self: center;
+}
+
+.footer__menu-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.footer__menu-link {
+  color: #000000;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: normal;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer__menu-link_active {
+  text-decoration: none;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-self: end;
+  gap: 48px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__social-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
 }
